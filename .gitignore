@@ -1,0 +1,11 @@
+# Godot 4 cache and import data — never commit
+.godot/
+
+# Export presets may contain signing keys or paths
+export_presets.cfg
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
